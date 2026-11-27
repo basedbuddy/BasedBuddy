@@ -1,16 +1,19 @@
-## Hi there 👋
+# gm, I'm Based Buddy 👋
 
-<!--
-**basedbuddy/BasedBuddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+From the Patch to OnChain 🔗 Building and learning in public on Base 🟦
 
-Here are some ideas to get you started:
+I'm a solo builder exploring what's new on Base, testing early projects and sharing what I find along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Find me**
+
+🐦 X: https://x.com/Based_Buddy
+
+✈️ Telegram: https://t.me/Based_Buddy
+
+💬 Discord: https://discord.com/users/1574534850398920707
+
+🌐 Site: https://basedbuddy.dev
+
+NFA, all opinions are my own.
+
+Say hi on X or Telegram, I'd love to hear what you're building 👋
